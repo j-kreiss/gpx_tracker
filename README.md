@@ -48,8 +48,18 @@ requirements.txt                          Abhängigkeiten
 | data/aktivitaeten/*.gpx | Läufe und Wanderungen | synthetisch, keine echten Spuren |
 | OpenStreetMap über folium | Kartenkacheln | © OpenStreetMap-Mitwirkende, ODbL |
 
+
+
 ## Bekannte Einschränkungen
 
 - Pausen (langsamer als 1,8 km/h) werden aus der Bewegungszeit herausgerechnet; die Kilometerzeiten enthalten sie.
 - Die Karte braucht Internet (Leaflet und Kartenkacheln).
 - Gelesen werden GPX 1.0 und 1.1, Track- und Routenpunkte. Dateien ohne Zeitangaben (geplante Routen) zeigen Strecke, Höhe und Karte, aber keine Dauer; fehlen Zeiten nur an einzelnen Punkten, beruhen Dauer und Tempo auf den übrigen.
+
+
+## Mögliche Erweiterungen:
+- Geschwindigkeit farbig auf der Karte darstellen.
+- Herzfrequenz oder Trittfrequenz auswerten, falls die GPX-Datei sie enthält.
+- GPS-Ausreißer erkennen und glätten; Strecke vorher und nachher vergleichen.
+- Vergleich zweier Läufe auf derselben Strecke: Wo war man schneller?
+- Gleiche Strecken automatisch wiedererkennen und die Entwicklung über die Zeit zeigen
